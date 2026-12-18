@@ -4,12 +4,12 @@ import { getFirestore } from 'firebase/firestore'
 import { getStorage } from 'firebase/storage'
 
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || 'AIzaSyD7qPU6OUvTLwL_q3hYpxd9PJQmLJqDtdM',
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || 'college-connect-ad363.firebaseapp.com',
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || 'college-connect-ad363',
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || 'college-connect-ad363.firebasestorage.app',
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || '511580303980',
-  appId: import.meta.env.VITE_FIREBASE_APP_ID || '1:511580303980:web:113e95da4b8bed67465e49',
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || 'AIzaSyCYbEnJgjzEpXAK-HxAoq2goCnZ-dgEYqc',
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || 'college-life-7b231.firebaseapp.com',
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || 'college-life-7b231',
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || 'college-life-7b231.firebasestorage.app',
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || '634643114276',
+  appId: import.meta.env.VITE_FIREBASE_APP_ID || '1:634643114276:web:ca75b631ec6de357f3ebb1',
 }
 
 const app = initializeApp(firebaseConfig)
